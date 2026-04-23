@@ -8,10 +8,15 @@ Este programa simula un proceso de "desencriptación" mediante la manipulación 
 
 ## Segmentación de la Clave
 * **La clave procesada es**: HomeroSimpson1970SpringfieldUSA
+
 El programa utiliza los siguientes rangos para la extracción:
 
 Nombre: Caracteres del 0 al 6.
+
 Apellido: Caracteres del 6 al 13.
+
 Año: Caracteres del 13 al 17.
+
 Estado: Caracteres del 17 al 28.
+
 País: Caracteres del 28 al 31.
